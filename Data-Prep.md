@@ -1,6 +1,6 @@
 ## Data Prep
 
-Keep a record here of key edits made to source data
+Keep a record here of key edits made to source data during prep
 
 ***
 
