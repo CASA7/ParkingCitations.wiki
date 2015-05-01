@@ -3,8 +3,7 @@
 
 # Data Prep
 
-**1st May: **
-**Fields amended whilst fixing the data-time field**
+**1st May: Fields amended whilst fixing the data-time field**
 **Output file: Parking_Citations_DateTime.csv**
 
 ***
