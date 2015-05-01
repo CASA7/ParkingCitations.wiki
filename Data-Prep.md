@@ -8,12 +8,10 @@ Keep a record here of key edits made to source data during prep
 
 **Output file: Parking_Citations_DateTime.csv**
 
-Three records had imported incorrectly due to additional semicolon creating unwanted column between tag and citation:
+Three records had imported incorrectly due to additional semicolon creating unwanted column between tag and citation. Formatting has been corrected:
 * 97544837
 * 96033840
 * 95663118
-
-Formatting has been corrected
 
 Three records have no data. Should be removed (have left in for now)
 * 143917
