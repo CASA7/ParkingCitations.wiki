@@ -4,7 +4,8 @@
 # Data Prep
 ===========
 
-1st May: Fields amended whilst fixing the data-time field - output file: Parking_Citations_DateTime.csv
+1st May: 
+Fields amended whilst fixing the data-time field - output file: Parking_Citations_DateTime.csv
 -------
 Three records had imported incorrectly due to additional semicolon creating unwanted column between tag and citation:
 * 97544837
