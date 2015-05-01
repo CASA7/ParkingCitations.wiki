@@ -4,7 +4,7 @@ Keep a record here of key edits made to source data during prep
 
 ***
 
-**1st May: Fields amended whilst fixing the data-time field**
+**1st May: Fields amended whilst fixing the date-time field**
 
 **Output file: Parking_Citations_DateTime.csv**
 
