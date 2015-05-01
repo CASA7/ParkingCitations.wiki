@@ -1,4 +1,4 @@
-Keep a record here of key edits made to source data during prep
+Keep a record here of key edits made to source data during prep. Separate each update using horizontal lines
 
 ***
 
