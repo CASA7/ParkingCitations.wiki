@@ -12,6 +12,7 @@ Three records had imported incorrectly due to additional semicolon creating unwa
 * 97544837
 * 96033840
 * 95663118
+
 Formatting has been corrected
 
 Three records have no data. Should be removed (have left in for now)
